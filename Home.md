@@ -22,7 +22,7 @@ For a few years there has been a kind of underground movement of people bringing
 
 [[(Session 1 - hedgehog) Services Not Projects Steve P | https://etherpad.net/p/pu19-s1-hedgehog ]]
 
-[[(Session 1 - gorilla) The Public Contract Regulations 2015 are a disaster | https://etherpad.net/p/pu19-s1-gorilla ]]
+[[(Session 1 - gorilla) The Public Contract Regulations 2015 are a disaster Craig | https://etherpad.net/p/pu19-s1-gorilla ]]
 
 [[(Session 1 - tortoise) How do you get the best from your lawyer? Helen Andrews | https://etherpad.net/p/pu19-s1-tortoise ]]
 
