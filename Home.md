@@ -20,27 +20,27 @@ For a few years there has been a kind of underground movement of people bringing
 
 [[Session 1 - elephant | https://etherpad.net/p/pu19-s1-elephant ]]
 
-[[Session 1 - ostrich How can data improve procurement @ianmakgill | https://etherpad.net/p/pu19-s1-ostrich ]]
+[[(Session 1 - ostrich) How can data improve procurement @ianmakgill | https://etherpad.net/p/pu19-s1-ostrich ]]
 
 [[Session 1 - lion | https://etherpad.net/p/pu19-s1-lion ]]
 
-[[Session 1 - hedgehog Services Not Projects Steve P | https://etherpad.net/p/pu19-s1-hedgehog ]]
+[[(Session 1 - hedgehog) Services Not Projects Steve P | https://etherpad.net/p/pu19-s1-hedgehog ]]
 
 [[Session 1 - penguin | https://etherpad.net/p/pu19-s1-penguin ]]
 
-[[Session 1 - gorilla The Public Contract Regulations 2015 are a disaster | https://etherpad.net/p/pu19-s1-gorilla ]]
+[[(Session 1 - gorilla) The Public Contract Regulations 2015 are a disaster | https://etherpad.net/p/pu19-s1-gorilla ]]
 
-[[Session 1 - tortoise How do you get the best from your lawyer? Helen Andrews | https://etherpad.net/p/pu19-s1-tortoise ]]
+[[(Session 1 - tortoise) How do you get the best from your lawyer? Helen Andrews | https://etherpad.net/p/pu19-s1-tortoise ]]
 
-[[Session 1 - dolphin Total Cost of Ownership in Lean Agile Procurement - Sara Fontanelle | https://etherpad.net/p/pu19-s1-dolphin ]]
+[[(Session 1 - dolphin) Total Cost of Ownership in Lean Agile Procurement - Sara Fontanelle | https://etherpad.net/p/pu19-s1-dolphin ]]
 
-[[Session 1 - bear User stories not requirements will give us better procurement @madebycatem | https://etherpad.net/p/pu19-s1-bear ]]
+[[(Session 1 - bear) User stories not requirements will give us better procurement @madebycatem | https://etherpad.net/p/pu19-s1-bear ]]
 
 [[Session 1 - snake | https://etherpad.net/p/pu19-s1-snake ]]
 
 [[Session 1 - rabbit | https://etherpad.net/p/pu19-s1-rabbit ]]
 
-[[Session 1 - parrot What "Good Practice" looks like in vendor management for digital procurement John Wright| https://etherpad.net/p/pu19-s1-parrot ]]
+[[(Session 1 - parrot) **What "Good Practice" looks like in vendor management for digital procurement** John Wright| https://etherpad.net/p/pu19-s1-parrot ]]
 
 
 ### Session 2
