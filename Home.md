@@ -1,4 +1,6 @@
-The second Procurement Unconference, will bring together an eclectic group of people from both public and private sectors to discuss the procurement challenges surrounding digital, data and technology (DDaT). As you would expect, the focus will be on delivery.
+The second Procurement Unconference has brought together an eclectic group of people from both public and private sectors to discuss the procurement challenges surrounding digital, data and technology (DDaT). 
+
+The focus will be on delivery.
 
 We are meeting at the offices of Clifford Chance in the London Docklands on Monday 17th June 2019.
 
@@ -18,27 +20,27 @@ For a few years there has been a kind of underground movement of people bringing
 
 [[Session 1 - elephant | https://etherpad.net/p/pu19-s1-elephant ]]
 
-[[Session 1 - ostrich | https://etherpad.net/p/pu19-s1-ostrich ]]
+[[Session 1 - ostrich How can data improve procurement @ianmakgill | https://etherpad.net/p/pu19-s1-ostrich ]]
 
 [[Session 1 - lion | https://etherpad.net/p/pu19-s1-lion ]]
 
-[[Session 1 - hedgehog | https://etherpad.net/p/pu19-s1-hedgehog ]]
+[[Session 1 - hedgehog Services Not Projects Steve P | https://etherpad.net/p/pu19-s1-hedgehog ]]
 
 [[Session 1 - penguin | https://etherpad.net/p/pu19-s1-penguin ]]
 
-[[Session 1 - gorilla | https://etherpad.net/p/pu19-s1-gorilla ]]
+[[Session 1 - gorilla The Public Contract Regulations 2015 are a disaster | https://etherpad.net/p/pu19-s1-gorilla ]]
 
-[[Session 1 - tortoise | https://etherpad.net/p/pu19-s1-tortoise ]]
+[[Session 1 - tortoise How do you get the best from your lawyer? Helen Andrews | https://etherpad.net/p/pu19-s1-tortoise ]]
 
-[[Session 1 - dolphin | https://etherpad.net/p/pu19-s1-dolphin ]]
+[[Session 1 - dolphin Total Cost of Ownership in Lean Agile Procurement - Sara Fontanelle | https://etherpad.net/p/pu19-s1-dolphin ]]
 
-[[Session 1 - bear | https://etherpad.net/p/pu19-s1-bear ]]
+[[Session 1 - bear User stories not requirements will give us better procurement @madebycatem | https://etherpad.net/p/pu19-s1-bear ]]
 
 [[Session 1 - snake | https://etherpad.net/p/pu19-s1-snake ]]
 
 [[Session 1 - rabbit | https://etherpad.net/p/pu19-s1-rabbit ]]
 
-[[Session 1 - parrot | https://etherpad.net/p/pu19-s1-parrot ]]
+[[Session 1 - parrot What "Good Practice" looks like in vendor management for digital procurement John Wright| https://etherpad.net/p/pu19-s1-parrot ]]
 
 
 ### Session 2
@@ -53,7 +55,7 @@ For a few years there has been a kind of underground movement of people bringing
 
 [[Session 2 - penguin | https://etherpad.net/p/pu19-s2-penguin ]]
 
-[[Session 2 - gorilla | https://etherpad.net/p/pu19-s2-gorilla ]]
+[[Session 2 - gorilla  | https://etherpad.net/p/pu19-s2-gorilla ]]
 
 [[Session 2 - tortoise | https://etherpad.net/p/pu19-s2-tortoise ]]
 
