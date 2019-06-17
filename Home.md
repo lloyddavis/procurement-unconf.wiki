@@ -62,9 +62,9 @@ For a few years there has been a kind of underground movement of people bringing
 
 [[(Session 2 - bear) How does AI affect procurement? @IanMakgill | https://etherpad.net/p/pu19-s2-bear ]]
 
-[[Session 2 - snake | https://etherpad.net/p/pu19-s2-snake ]]
+[[Session 2 - rabbit Building relationships with SMEs under Frameworks, keeping it fair Ayala Gordon| https://etherpad.net/p/pu19-s2-rabbit ]]
 
-[[Session 2 - rabbit | https://etherpad.net/p/pu19-s2-rabbit ]]
+[[Session 2 - snake | https://etherpad.net/p/pu19-s2-snake ]]
 
 [[Session 2 - lion | https://etherpad.net/p/pu19-s2-lion ]]
 
@@ -84,7 +84,7 @@ For a few years there has been a kind of underground movement of people bringing
 
 [[(Session 3 - gorilla) Digital procurement outcomes - how to cost and stay on budget Jackie | https://etherpad.net/p/pu19-s3-gorilla ]]
 
-[[(Session 3 - tortoise) Building relationships with SMEs under Frameworks, keeping it fair Ayala Gordon | https://etherpad.net/p/pu19-s3-tortoise ]]
+[[(Session 3 - tortoise) | https://etherpad.net/p/pu19-s3-tortoise ]]
 
 [[(Session 3 - dolphin) Procuring agile in a waterfall world Ayala Gordon | https://etherpad.net/p/pu19-s3-dolphin ]]
 
