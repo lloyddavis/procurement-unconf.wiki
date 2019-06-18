@@ -75,7 +75,11 @@ At our unconferences the agenda for the day is set by participants expressing qu
 [[Can we please clarify and simplify Approval processes within government| https://etherpad.net/p/pu19-s3-parrot ]] John Wright (parrot)
 
 
+### Photos
+[[Lloyd Davis on Flickr | https://www.flickr.com/photos/lloyd-davis/albums/72157709138894917]]
 
+### Blogging and other Coverage
+[[On procurement conferences and unconferences | http://www.telles.eu/blog/2019/6/17/on-procurement-conferences-and-unconferences]] Pedro Telles
 
 
 
