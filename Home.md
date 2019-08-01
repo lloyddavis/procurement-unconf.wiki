@@ -8,7 +8,7 @@ We met at the offices of Clifford Chance in the London Docklands on Monday 17th 
 
 ### Agenda Setting & Reports
 
-At our unconferences the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on. Participants who suggest a topic for conversation are expected to report something of what happened during their session. The links below will take you to an editor (with version control!) for you to see what has been reported or to add your own experience and thoughts on the subject if you were there. The animal names in brackets refer to the spaces that we used on the day and should not be taken as a metaphorical description of either the person leading or the subject matter.
+At our unconferences the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on. Participants who suggest a topic for conversation are expected to report something of what happened during their session. The links below will take you to an editor (with version control!) for you to see what has been reported or to add your own experience and thoughts on the subject if you were there. Those *with* some content already are emboldened. The animal names in brackets refer to the spaces that we used on the day and should not be taken as a metaphorical description of either the person leading or the subject matter!
 
 
 
@@ -18,11 +18,11 @@ At our unconferences the agenda for the day is set by participants expressing qu
 
 [[How can data improve procurement?  | https://etherpad.net/p/pu19-s1-ostrich ]] @ianmakgill (ostrich) 
 
-[[Services Not Projects Steve P | https://etherpad.net/p/pu19-s1-hedgehog ]] Steve Parks (hedgehog)
+**[[Services Not Projects | https://etherpad.net/p/pu19-s1-hedgehog ]] Steve Parks (hedgehog)**
 
-[[The Public Contract Regulations 2015 are a disaster | https://etherpad.net/p/pu19-s1-gorilla ]] Craig (gorilla)
+**[[The Public Contract Regulations 2015 are a disaster | https://etherpad.net/p/pu19-s1-gorilla ]] Craig Garsed(gorilla)**
 
-[[How do you get the best from your lawyer? | https://etherpad.net/p/pu19-s1-tortoise ]] Helen Andrews (tortoise)
+**[[How do you get the best from your lawyer? | https://etherpad.net/p/pu19-s1-tortoise ]] Helen Andrews (tortoise)**
 
 [[Total Cost of Ownership in Lean Agile Procurement | https://etherpad.net/p/pu19-s1-dolphin ]] Sara F (dolphin)
 
@@ -40,11 +40,11 @@ At our unconferences the agenda for the day is set by participants expressing qu
 
 [[400% increased time to market with lean agile procurement| https://etherpad.net/p/pu19-s2-gorilla ]] Mirko (gorilla)
 
-[[Does Social Value have a place in digital procurement? If so what are we measuring| https://etherpad.net/p/pu19-s2-tortoise ]] Nicky (tortoise)
+**[[Does Social Value have a place in digital procurement? If so what are we measuring| https://etherpad.net/p/pu19-s2-tortoise ]] Nicky (tortoise)**
 
 [[Joint Procurement/Contract Mgt Collaboration within Public/Local Gov| https://etherpad.net/p/pu19-s2-parrot ]] Karim (parrot)
 
-[[Unlocking AI Procurement| https://etherpad.net/p/pu19-s2-dolphin ]] @jacquitaylorfb (dolphin)
+**[[Unlocking AI Procurement| https://etherpad.net/p/pu19-s2-dolphin ]] @jacquitaylorfb (dolphin)**
 
 [[How does AI affect procurement?| https://etherpad.net/p/pu19-s2-bear ]] @IanMakgill (bear)
 
@@ -58,7 +58,7 @@ At our unconferences the agenda for the day is set by participants expressing qu
 
 [[FAILCAMP (safespace to unburden yourself)| https://etherpad.net/p/pu19-s3-lion ]]  Ann K (lion)
 
-[[Gov <3 SME <3 Gov? Intention is there practice lags| https://etherpad.net/p/pu19-s3-hedgehog ]] Steve P (hedgehog)
+**[[Gov <3 SME <3 Gov? Intention is there practice lags| https://etherpad.net/p/pu19-s3-hedgehog ]] Steve P (hedgehog)**
 
 [[Running and how it's helped me become a better Procurement Professional| https://etherpad.net/p/pu19-s3-penguin ]] Kobirul Islam (penguin)
 
